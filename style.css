@@ -1,0 +1,199 @@
+@font-face {
+    font-family: 'RedHatBold';
+    src: url('assets/fonts/static/RedHatText-Bold.ttf') format('truetype');
+    font-weight: bold;
+    font-style: normal;
+}
+
+ h1 {
+    font-family: 'RedHatBold', sans-serif !important;
+}
+.ui{
+    display: flex;
+}
+.container{
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+.row{
+    display: flex;
+    justify-content: space-around;
+}
+.image{
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+    display: block;
+    border-radius: 6px;
+}
+.btn{
+    font-family: 'RedHatBold', sans-serif !important;
+    position:relative;
+    bottom: 20px;
+    left: 4.4em;
+    background-color: white;
+    padding: 10px 8px;
+    border-radius: 20px;
+    border: 2px solid rgb(102, 68, 24);;
+    font-size: 10px;
+    cursor: pointer;
+
+}
+.icon{
+    color: rgb(179, 145, 54);
+    margin-right: 7px;
+    font-size: medium;
+}
+.add{
+    color:  rgb(148, 117, 32);;
+    font-size: 13px;
+}
+
+.item{
+    font-family: 'RedHatBold', sans-serif !important;
+    font-size: 12px;
+    position: relative;
+    top: -22px;
+    color:  rgb(141, 121, 64);
+}
+.itemname{
+    font-family: 'RedHatBold', sans-serif !important;
+    font-size: 14px;
+    position: relative;
+    top: -30px;
+    color:  rgb(102, 68, 24);;
+}
+.price{
+    font-family: 'RedHatBold', sans-serif !important;
+    font-size: 14px;
+    position: relative;
+    top: -38px;
+    color:  rgb(34, 27, 18);;
+}
+.con2{
+    width: 30%;
+   
+}
+.con2 h3{
+    font-size: 30px;
+    color: rgb(179, 145, 54);
+    
+}
+.con2 img{
+    position: relative;
+    margin-left: 5em;
+}
+.con2 p{
+    color: brown;
+}
+.bill{
+    width: 100%;
+    background-color: rgb(233, 223, 210);
+    height: 40%;
+    display: none;
+    padding: 20px;
+
+}
+#totalprice{
+    color: black;
+    font-family: 'RedHatBold', sans-serif !important;
+    font-size: medium;
+}
+#confirmorder{
+    flex-grow: 0; 
+    width: fit-content;
+    background-color:rgb(177, 116, 37) ;
+    border: 2px solid rgb(17, 16, 12);
+    padding: 10px 8px;
+    font-family:'RedHatBold', sans-serif !important; ;
+    cursor: pointer;
+    border-radius: 20px;
+}
+.ordershow{
+    position: absolute;
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+
+    width: 100%;
+    height: 100em;
+    background: rgba(0, 0, 0, 0.5); 
+    backdrop-filter: blur(5px); 
+    display: none; 
+    justify-content: center;
+    align-items: center;
+   
+
+}
+.ordercart{
+    width: auto;
+    height: 200px;
+    background-color: white;
+    padding-left: 20px;
+    padding-right: 40px;
+    padding-top: 20px;
+    padding-bottom: 60px;
+}
+@media (max-width: 1024px) {
+    .ui{
+        display: block;
+    }
+   .container{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    
+   }
+   .con2{
+ width: 100%;
+   
+}
+.ordershow{
+    height: 100em;
+}
+}
+
+/* Mobile (up to 767px) */
+@media (max-width: 767px) {
+    .ui{
+        display: block;
+    }
+   .container{
+    width: 100%;
+    display: block;
+  
+    
+   }
+   .row{
+    display: block;
+    
+   }
+
+   .col{
+   
+    width: 100%;
+    margin-left: 100px;
+   }
+   .image{
+    
+    width: 50%;
+    height: 200px;
+    object-fit: cover; 
+    display: block;
+    border-radius: 6px;
+}
+.con2{
+   width: 100%;
+   
+}
+.ordershow{
+   
+    
+        width: 100%;
+        height: 100rem;
+      
+}
+}

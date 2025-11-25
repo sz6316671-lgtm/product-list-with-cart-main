@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- displays site properly based on user's device -->
+
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+
+  <title>Frontend Mentor | Product list with cart</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <!-- Feel free to remove these styles or customise in your own stylesheet 👍 -->
+  <style>
+    .attribution {
+      font-size: 11px;
+      text-align: center;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  </style>
+</head>
+
+<body>
+
+  <h1> Desserts </h1>
+  <div class="ui">
+    <div class="container">
+      <div class="row">
+        <div class="col">
+          <img src="assets/images/image-waffle-desktop.jpg" alt="" class="image">
+
+          <button class="btn" onclick="addcart(this)"><i class="fa-solid fa-cart-shopping icon"></i><span
+              class="add">Add to
+              Cart</span></button>
+
+          <p class="item">Waffle</p>
+          <p class="itemname">Waffle with Berries</p>
+          <p class="price">$6.50</p>
+        </div>
+        <div class="col">
+          <img src="assets/images/image-creme-brulee-desktop.jpg" alt="" class="image">
+          <button class="btn" onclick="addcart(this)"><i class="fa-solid fa-cart-shopping icon"></i><span
+              class="add">Add to
+              Cart</span></button>
+          <p class="item">Creme Brulee</p>
+          <p class="itemname">Vanilla Bean Creme Brulee</p>
+          <p class="price">$7.00</p>
+        </div>
+        <div class="col">
+          <img src="assets/images/image-macaron-desktop.jpg" alt="" class="image">
+          <button class="btn" onclick="addcart(this)"><i class="fa-solid fa-cart-shopping icon"></i><span
+              class="add">Add to
+              Cart</span></button>
+          <p class="item">Macaron</p>
+          <p class="itemname">Macaron Mix of Five</p>
+          <p class="price">$8.00</p>
+        </div>
+
+      </div>
+      <div class="row">
+        <div class="col">
+          <img src="assets/images/image-tiramisu-desktop.jpg" alt="" class="image">
+          <button class="btn" onclick="addcart(this)"><i class="fa-solid fa-cart-shopping icon"></i><span
+              class="add">Add to
+              Cart</span></button>
+          <p class="item">Tiramisu</p>
+          <p class="itemname">Classic Tiramisu</p>
+          <p class="price">$5.50</p>
+        </div>
+        <div class="col">
+          <img src="assets/images/image-baklava-desktop.jpg" alt="" class="image">
+          <button class="btn" onclick="addcart(this)"><i class="fa-solid fa-cart-shopping icon"></i><span
+              class="add">Add to
+              Cart</span></button>
+          <p class="item">Baklava</p>
+          <p class="itemname">Pistachio Baklava</p>
+          <p class="price">$4.00</p>
+        </div>
+        <div class="col">
+          <img src="assets/images/image-meringue-desktop.jpg" alt="" class="image">
+          <button class="btn" onclick="addcart(this)"><i class="fa-solid fa-cart-shopping icon"></i><span
+              class="add">Add to
+              Cart</span></button>
+          <p class="item">Pie</p>
+          <p class="itemname">Lemon Meringue Pie</p>
+          <p class="price">$6.50</p>
+        </div>
+      </div>
+      <div class="row">
+        <div class="col">
+          <img src="assets/images/image-cake-desktop.jpg" alt="" class="image">
+          <button class="btn" onclick="addcart(this)"><i class="fa-solid fa-cart-shopping icon"></i><span
+              class="add">Add to
+              Cart</span></button>
+          <p class="item">Cake</p>
+          <p class="itemname"> Red Velvet Cake</p>
+          <p class="price">$4.50</p>
+        </div>
+        <div class="col">
+          <img src="assets/images/image-brownie-desktop.jpg" alt="" class="image">
+          <button class="btn" onclick="addcart(this)"><i class="fa-solid fa-cart-shopping icon"></i><span
+              class="add">Add to
+              Cart</span></button>
+          <p class="item">Brownie</p>
+          <p class="itemname"> Salted Caramel Brownie</p>
+          <p class="price">$4.50</p>
+        </div>
+        <div class="col">
+          <img src="assets/images/image-panna-cotta-desktop.jpg" alt="" class="image">
+          <button class="btn" onclick="addcart(this)"><i class="fa-solid fa-cart-shopping icon"></i><span
+              class="add">Add to
+              Cart</span></button>
+          <p class="item">Panna Cotta</p>
+          <p class="itemname">Vanilla Panna Cotta</p>
+          <p class="price">$6.50</p>
+        </div>
+      </div>
+    </div>
+    <div class="con2">
+      <h3>Your Cart <span id="totalitem">0</span></h3>
+      <div class="itemlist">
+        <img src="assets/images/illustration-empty-cart.svg" alt="">
+        <p>Your Items will appear here</p>
+      </div>
+      <div class="bill">
+        <button id="confirmorder">Confirm Order</button>
+      </div>
+    </div>
+  </div>
+  </div>
+  <div class="ordershow">
+    <div class="ordercart">
+      <p id="ordershowmenu">
+
+      </p>
+      <a href="index.html">
+        <button>Back to Page</button>
+      </a>
+      
+    </div>
+  </div>
+
+
+
+
+
+
+
+
+  Your Cart (<!-- Quantity -->)
+  Your added items will appear here
+
+  <div class="attribution">
+    Challenge by <a href="https://www.frontendmentor.io?ref=challenge">Frontend Mentor</a>.
+    Coded by <a href="#">Your Name Here</a>.
+  </div>
+  <script src="script.js"></script>
+</body>
+
+</html>
